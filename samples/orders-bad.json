@@ -1,0 +1,14 @@
+{
+  "tick_size": "0.01",
+  "min_order_size": "5",
+  "now": 1800000000,
+  "orders": [
+    {"id": "wrong-amount", "kind": "limit", "side": "BUY", "order_type": "GTC", "price": "0.52", "size": "10", "maker_amount": "5200001", "taker_amount": "10000000"},
+    {"id": "off-grid", "kind": "limit", "side": "BUY", "order_type": "GTC", "price": "0.525", "size": "10", "maker_amount": "5250000", "taker_amount": "10000000"},
+    {"id": "too-small", "kind": "limit", "side": "SELL", "order_type": "GTC", "price": "0.52", "size": "4", "maker_amount": "4000000", "taker_amount": "2080000"},
+    {"id": "three-decimals", "kind": "limit", "side": "SELL", "order_type": "GTC", "price": "0.52", "size": "10.005", "maker_amount": "10000000", "taker_amount": "5200000"},
+    {"id": "post-fok", "kind": "limit", "side": "BUY", "order_type": "FOK", "post_only": true, "price": "0.52", "size": "10", "maker_amount": "5200000", "taker_amount": "10000000"},
+    {"id": "gtd-soon", "kind": "limit", "side": "BUY", "order_type": "GTD", "expiration": 1800000120, "price": "0.52", "size": "10", "maker_amount": "5200000", "taker_amount": "10000000"},
+    {"id": "numeric", "kind": "limit", "side": "BUY", "order_type": "GTC", "price": 0.52, "size": "10", "maker_amount": "5200000", "taker_amount": "10000000"}
+  ]
+}
