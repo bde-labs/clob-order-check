@@ -1,0 +1,19 @@
+{
+  "tick_size": "0.01",
+  "min_order_size": "5",
+  "now": 1800000000,
+  "orders": [
+    {"id": "buy-1", "kind": "limit", "side": "BUY", "order_type": "GTC", "price": "0.52", "size": "10", "maker_amount": "5200000", "taker_amount": "10000000"},
+    {"id": "sell-1", "kind": "limit", "side": "SELL", "order_type": "GTC", "post_only": true, "price": "0.52", "size": "10", "maker_amount": "10000000", "taker_amount": "5200000"},
+    {"id": "gtd-1", "kind": "limit", "side": "BUY", "order_type": "GTD", "expiration": 1800000240, "price": "0.52", "size": "10", "maker_amount": "5200000", "taker_amount": "10000000"},
+    {"id": "market-1", "kind": "market", "side": "BUY", "order_type": "FOK", "amount": "10", "max_price": "0.52", "maker_amount": "10000000", "taker_amount": "19230700"}
+  ],
+  "book": {
+    "declared_order": "bids_desc_asks_asc",
+    "bids": [{"price": "0.52", "size": "30"}, {"price": "0.51", "size": "20"}],
+    "asks": [{"price": "0.54", "size": "25"}, {"price": "0.55", "size": "10"}]
+  },
+  "responses": [
+    {"success": true, "orderID": "resp-1", "status": "live", "errorMsg": ""}
+  ]
+}
