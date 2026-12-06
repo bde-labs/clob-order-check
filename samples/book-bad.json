@@ -1,0 +1,13 @@
+{
+  "tick_size": "0.01",
+  "min_order_size": "5",
+  "book": {
+    "declared_order": "bids_desc_asks_asc",
+    "bids": [{"price": "0.55", "size": "10"}, {"price": "0.555", "size": "5"}],
+    "asks": [{"price": "0.54", "size": "10"}, {"price": "0.54", "size": "5"}]
+  },
+  "responses": [
+    {"success": true, "orderID": "resp-1", "status": "", "errorMsg": "post-only mode"},
+    {"success": true, "orderID": "resp-2", "status": "matched"}
+  ]
+}
