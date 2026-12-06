@@ -1,0 +1,9 @@
+{
+  "tick_size": "0.01",
+  "min_order_size": "5",
+  "book": {
+    "declared_order": "as_listed",
+    "bids": [{"price": "0.08", "size": "100"}, {"price": "0.09", "size": "50"}],
+    "asks": [{"price": "0.99", "size": "40"}, {"price": "0.98", "size": "60"}]
+  }
+}

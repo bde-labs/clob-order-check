@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest discover -s tests -t . || fail=1
+expect() {
+  want=$1
+  shift
+  python3 -B -m clob_order_check "$@" >/dev/null 2>&1
+  code=$?
+  [ "$code" -eq "$want" ] || { echo "expected exit $want for: $*, got $code"; fail=1; }
+}
+expect 0 samples/orders-ok.json
+expect 0 samples/book-warn.json
+expect 1 samples/orders-bad.json
+expect 1 samples/book-bad.json
+expect 1 samples/tick-bad.json
+expect 1 --json samples/orders-ok.json samples/orders-bad.json
+expect 2 samples/broken.json
+expect 2 samples/missing.json
+expect 2 --bogus
+expect 2
+if [ $fail -eq 0 ]; then echo "check: ok"; else echo "check: FAILED"; fail=1; fi
+exit $fail
